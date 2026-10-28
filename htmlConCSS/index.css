@@ -1,0 +1,137 @@
+/* Propiedades de Fondo
+background-color
+background-image
+background-repeat
+background-position
+background-attachment
+background-size
+background
+Opacidad
+Propiedades relacionadas a fuentes
+font-family
+font-size
+font-style
+font-weight
+font
+Propiedades Relacionadas al Texto:
+text-decoration
+text-transform
+text-align
+text-indent
+word-spacing
+vertical-align
+line-height
+letter-spacing
+color */
+
+h1{
+    color: #ff3737;
+}
+p {
+    /* font: italic 50px 'Courier New', Courier, monospace; */ /*font abreviado*/
+    font-family: 'Courier New', Courier, monospace;
+    /*fuente*/
+    font-size: 18px;
+    /*tamaño */
+    font-style: italic;
+    /* cursiva*/
+    font-weight: bold;
+    /* grosor*/
+    font-variant: small-caps;
+    /* Todas las letras se vean como mayúsculas
+Pero las que eran minúsculas se ven más pequeñas*/
+    line-height: 1.5;/*Interlineado*/
+    letter-spacing: 5px; /*Espacio dentro de cada letra*/
+    word-spacing: 5px;/*Espacio entre palabras*/
+    text-transform: lowercase  ; /*Convertir todo a mayuscula o minuscula o capitaliza coloca cada primera letra de cada palabra en mayuscula*/
+    text-decoration:underline #cdaeff wavy; /*Decorar el texto (underline)*/ /*El color de line*//*Style*/
+      /**/
+}
+nav{
+    background-color: antiquewhite;
+    font-display: block;
+}
+
+/*Especficidad: como jerarqui osesa primero toma la clase y luego lo demás*/
+/*Selectores de clase*/
+.parrafo{
+    font-size: 25px;
+    color: #f68945;
+    background-color: #24e3fc;
+    background-image: url(./images/proxima-luna-llen.jpg);
+    height: 300px; /*tamaño del fondo*/
+    background-size: 300px 200px;/*NOs permite ajustar el tamaño a nuestro imagen de fondo*/ /*cuando usamos porcentaje x y y cuando no usamos y x*/
+    background-repeat:no-repeat; /*Tiene verios atributos como no repetir hacer que vaya a la izquierda etc*/
+    /* background-position: top center; Centrar el fondo tiene dos valores horizontal y vertical */
+    background-attachment: scroll;/*valores: scroll, local, ficxed*/
+    /* background: ;Abreviarura de todas las propiedades color img repeat posicion / size tatch */
+    opacity: 0.8; /*opacidad*/
+}
+
+.texto{
+    text-align: center ; /* alinear centrar, left, rigth del texto*/
+    text-indent: 200px; /*Indentar la primera linea como una sangria */
+    color: #2245e4;
+}
+
+.dato{
+    vertical-align: bottom; /*Solo funciona linea, INVESTIGAR MAS, sirve para sub indides o super indices*/
+
+}
+
+
+/* Borde de un elemento
+border-width
+border-style
+border-color
+border-top-width
+border-right-width
+border-bottom-width
+border-left-width
+border-top-style
+border-right-style
+border-bottom-style
+border-left-stylecolor
+border-top-color
+border-right-color
+border-bottom-color
+border-left-color
+border
+Listas
+list-style-type
+list-style-position
+list-style-image */
+
+
+/*Caja contendor styles entre otros*/
+
+.container{
+    /*boder: tamaño estilo color;*/ /*forma abreviada de border*/
+
+    width: 280px; /*Ancho*/
+    height: 200px; /*Alto*/
+    background-color: #eadcff;
+    border-style:double; /*Borde estilo*/
+    border-width: 10px; /*ancho del borde*/
+    border-color: black; /*color del borde*/
+    border-top-width: 15px; /*Ancho de la parte de arriba*/
+    border-right-width: 7px; /*Ancho de la parte de la derecha y asi sucecivamente con los 4 lados top,botton,rigth, left*/
+    border-left-style: dashed; /*Cambiar el estilo cada uno de los lados como  top,botton,rigth, left*/
+    border-bottom-color: #b91ca4;/*Cambiar color dependiendo de lado que queramos y asi con todos los lados */
+
+}
+
+.lista{
+    list-style-type:georgian; /*Cambiar el estilo o tipo de las biñetas, si no queremos que no hubiera nada es ,none,*/
+    list-style-position: inside; /*Espacio dentro de la bi;eta y la palabra*/
+
+    /* list-style-image: url(https://img.freepik.com/vector-gratis/arte-pixel-flor-diseno-plano_23-2149255775.jpg?semt=ais_hybrid&w=740&q=80) ; */
+    /*Colocar estilo a una biñeta con una imagen*/
+
+}
+
+#parrafo2{
+    color: #66c549;
+}
+
+/*HOver cambio de estado*/

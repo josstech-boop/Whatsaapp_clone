@@ -1,0 +1,260 @@
+/*Buena practica colocar los primero bloques*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: "Inter", sans-serif;
+    font-size: 62.5%;
+}
+
+/*Encabezado*/
+.header {
+    background-color: #fcf5ebcc;
+    width: 100%;
+    height: 6.4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2.5rem;
+    position: sticky;
+    top: 0;
+}
+
+.imgLogo {
+    width: 10rem;
+}
+
+.circle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #25D366;
+    border-radius: 8rem;
+    width: 4rem;
+    height: 4rem;
+    border: 0.1rem solid;
+    font-size: large;
+}
+
+.menuSize {
+    font-size: 2.5rem;
+}
+
+.sectionOne {
+    background-color: #fcf5ebcc;
+    padding: 2rem;
+}
+
+.intro {
+    background-image: url(./images/ImagenSeccion1_small.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center 12%;
+    width: 100%;
+    height:45rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 3rem;
+    border-bottom-left-radius: 1.5rem;
+    border-bottom-right-radius: 1.5rem;
+}
+
+.title {
+    margin-top: 4rem;
+    font-weight: 600rem;
+    color: white;
+    font-size: 5rem;
+}
+
+.description {
+    color: white;
+    font-size: 1.7rem;
+}
+
+.btn-download {
+    margin-top: 4rem;
+    font-size: large;
+    width: 100%;
+    padding: 1.6rem 2rem;
+    background-color: #25D366;
+    border-radius: 3rem;
+    border: none;
+}
+
+.description-2 {
+    margin: 1rem 0;
+    font-size: 1.2rem;
+    color: #5E5E5E;
+}
+
+.sectionTwo {
+    background-color: #fcf5ebcc;
+    padding: 2.5rem 2rem 0 2rem;
+}
+
+.img-bubuja1 {
+    height: auto;
+    max-width: 100%;
+}
+
+.sectionThree {
+    background-color: #fcf5ebcc;
+    padding: 3.2rem;
+    text-align: center;
+    font-size: 2.2rem;
+}
+
+.sectionFour {
+    background-color: #fcf5ebcc;
+    padding: 0 6rem;
+}
+
+.sectionFive {
+    padding: 5.6rem 2.4rem 3rem;
+    background-color: #fcf5ebcc;
+}
+
+.sectionFive-text1 {
+    font-size: 3.2rem;
+}
+
+.sectionFive-text2 {
+    margin: 2rem 0 2rem;
+    font-size: 1.6rem;
+}
+
+.sectionFive-text3 {
+    color: black;
+    text-decoration: none;
+    margin: 2rem 0 2rem;
+    font-size: 1.6rem;
+    border-bottom: 0.2rem solid #25D366;
+}
+
+.contenedorImg {
+    margin: 5rem 1rem 0;
+}
+
+.img-bubuja2 {
+    height: auto;
+    max-width: 100%;
+}
+
+.sectionSix {
+    padding: 5.6rem 2.4rem 3rem;
+    background-color: #0f1b24;
+}
+
+.sectionSix-text1 {
+    color: white;
+    font-size: 3.2rem;
+}
+
+.sectionSix-textVerde {
+    color: #25D366;
+    font-size: 3.2rem;
+}
+
+.sectionSix-text2 {
+    color: white;
+    margin: 2rem 0 2rem;
+    font-size: 1.6rem;
+}
+
+.sectionSix-text3 {
+    color: white;
+    text-decoration: none;
+    margin: 2rem 0 2rem;
+    font-size: 1.6rem;
+    border-bottom: 0.2rem solid #25D366;
+}
+
+.contenedorImg2 {
+    margin: 5rem 0 0;
+}
+
+.img-bubuja2 {
+    height: auto;
+    max-width: 100%;
+}
+
+.footer1 {
+    background-color: #2c3040;
+    padding: 3rem 6rem;
+
+}
+
+.footer2 {
+    border-top: #67ffcc solid 0.1rem;
+    border-bottom: #67ffcc solid 0.1rem;
+
+    background-color: #2c3040;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 1.5rem 0;
+}
+
+.circle2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1c1e21;
+    width: 5rem;
+    border-radius: 5rem;
+    border: 0.2rem solid white;
+    height: 5rem;
+    font-size: large;
+    color: white;
+}
+
+.btn-download2 {
+    font-size: large;
+    width: 100%;
+    padding: 2rem;
+    background-color: #25D366;
+    border-radius: 3rem;
+    border: none;
+}
+
+.container-footer {
+    padding: 2.5rem 2rem;
+    background-color: #2c3040;
+}
+
+.logoBlanco {
+    padding: 2.5rem 2rem;
+
+}
+.footer-info{
+    display: flex;
+   flex-wrap: wrap;
+   padding: 2rem;
+}
+.item{
+    color: white;
+ flex-basis: 50%;
+}
+
+.list-item{
+    list-style: none;
+    font-size: 1.6rem;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+
+}
+.item p{
+    font-size: 1.2rem;
+}
+.buttons, .menu{
+    display: none;
+}
+
+.group-images{
+    
+    display: none;
+}

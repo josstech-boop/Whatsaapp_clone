@@ -1,0 +1,29 @@
+.contenedor-principal {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: aliceblue;
+    width: 200px;
+    height: 400px;
+    border-style: solid;
+    border-radius: 10px;
+    padding: 25px 40px 10px 40px;
+    margin: 25px;
+    box-shadow: 0px 5px 10px crimson; /*sombra al rededor*/
+}
+
+p{
+    text-align: justify;
+}
+
+button {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: burlywood;
+    margin-top: 10px;
+    width: 100px;
+    height: 30px;
+    border-radius: 30px;
+
+}
+
+button:hover {
+    background-color: #f0dea4;
+}

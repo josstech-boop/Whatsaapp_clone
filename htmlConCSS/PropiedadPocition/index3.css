@@ -1,0 +1,26 @@
+/* Posiciones: top right botton left => arriba derecha abajo izquierda */
+p,
+ul {
+    border-width: 2pxs;
+    border-style: solid;
+    border-color: #000000;
+    padding: 20px 100px 30px 40px;
+}
+
+.block, li{
+    border-width: 2px;
+    border-style: solid;
+    border-color: blue;
+    padding: 10px;
+    margin: 0 0 0 5px;
+}
+
+ul{
+    display:flex;
+    list-style:none;
+}
+
+.block{
+    display:block;
+    margin: 10px 0 5px 0;
+}

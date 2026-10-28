@@ -1,0 +1,61 @@
+/*elemento universal*/
+/* *{
+    margin: 0;
+} */
+
+button{
+    background-color: aqua;
+    color: black;
+    width: 150px;
+    height: 50px;
+    border-radius: 10px;
+
+}
+
+/*Al pasarle la manita*/
+button:hover{
+    background-color: bisque;
+    color: aliceblue;
+
+}
+    /*Click*/
+
+button:active{
+    background-color: blueviolet;
+
+}
+
+    /*Cambia de color*/
+
+.buton2:focus{
+    background-color: brown;
+
+}
+div{
+    background-color: #9f9bd6;
+}
+    /*directo*/
+
+div p{
+    color: blue;
+}
+
+    /*Especifico*/
+
+div > p{
+    background-color: #7e4fff;
+    color: #429437;
+    font-size: 30px;
+}
+
+/*Selector adyacente*/
+/*Coloca estilo despues de ese elemento en este caso el primer siguiente elemento inmediato */
+h1 + p{
+    color: #f3f3f3;
+}
+
+
+/*Selector de atributos*/
+input[type="text"]{
+    border: 5px solid black;
+}

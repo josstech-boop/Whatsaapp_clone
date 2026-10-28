@@ -1,0 +1,41 @@
+.container{
+    margin-left: 850px;
+    margin-top: 300px;
+    text-align: center;
+}
+
+h1{
+    position: relative;
+    top: 30px;
+    
+}
+.caja-principal{
+    background-color: blue;
+    width: 350px;
+    height: 350px;
+}
+
+.titulo{
+    background-color: chartreuse;
+    color: black;
+    width: 250px;
+    height: 100px;
+    position: relative;
+    top: 50px;
+    left: 50px;
+}
+
+.texto{
+    position: relative;
+    top: 100px;
+    left:25px ;
+}
+
+.linea{
+    background-color: #f90000;
+    width: 300px;
+    margin-bottom: 60px ;
+}
+
+
+

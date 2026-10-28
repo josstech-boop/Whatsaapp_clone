@@ -1,0 +1,24 @@
+Ramas en gitHub
+
+git checkout -b NuevaRama => crea una nueva rama y se mueve a ella directamente
+git switch -> volver a la rama 
+git branch -D NOmbreRama => eliminar la rama que quisieramos
+
+git revert -> restaurar un commit realizado 
+
+mixed -> queda en el are de trabajos
+git reset => 
+--soft no elimina historial
+--hard si elimina el historial
+
+git tag -> etiqueta para identificar un commit 
+git show => para navegar los tag
+git deleted -D -> elimina mi etiqueta sin modificar nada no altera mi historial de mi commits
+
+git checkout -> 
+
+Resolucion de conflictos      
+
+
+
+

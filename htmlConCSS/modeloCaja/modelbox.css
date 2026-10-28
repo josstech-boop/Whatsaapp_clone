@@ -1,0 +1,39 @@
+.text {
+    background-color: #b398f4;
+    padding: 10px;
+    border: solid 5px #54c6bb;
+    margin: 10px;
+
+    height: 200px;
+    width: 200px;
+    max-height: 500px;
+    /*Darle un tamaño max en altura*/
+    max-width: 400px;
+    /*Darle un tamaño max en ancho*/
+    min-height: 200px;
+    /*Darle un tamaño min en alto*/
+    min-width: 100px;
+    /*Darle un tamaño min en ancho*/
+}
+
+.container {
+    background-color: #82cbff;
+    padding: 10px;
+    border: solid 5px #54c6bb;
+    margin: 10px;
+    height: 200px;
+    width: 300px;
+    box-sizing: content-box;
+    
+    overflow: auto;/*sirve para gestionar el contenido de un elemento cuando este es demasiado 
+    grande y desborda los límites (alto o ancho) de su contenedor. se puede usar over-flow en x o en y */
+}
+
+/*Investigar box-sizzing*/
+span {
+    background-color: bisque;
+    border-radius: 5px;
+    box-decoration-break: clone;
+    /*como hacer responsive a una lineas */
+    border: solid orangered;
+}

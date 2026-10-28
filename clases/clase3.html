@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- meta -->
+    <title>Formularios</title>
+</head>
+
+<body>
+    <!-- forms -->
+    <!-- get: enviar informacion post enviar informacion al servidor put: editar delete: eliminar -->
+    <!-- enctype="multipart/form-data es un atributo para enviar al servidor texto y binario(docuemtos) -->
+    <form action="#" method="post" enctype="multipart/form-data">
+        Ingrese su nombre:
+        <!-- placeholder texto desvanecido -->
+        <input type="text" name="nombre" placeholder="aqui tu nombre" />
+        <!-- valor por defecto -->
+        <!-- size tamaño del input -->
+        <input type="text" name="nombre" value="josstech_bb" size="50" />
+        <br> <br>
+        Ingrese su password:
+        <input type="password" name="contraseña">
+        <br><br>
+        comentarios: <br>
+        <textarea name="comentarios" id="comentario"></textarea> <br>
+        <!-- colocar el tamaño del cuadro -->
+        <textarea name="comentarios1" id="comentario1" cols="20" rows="20"></textarea>
+        <br><br>
+        <!-- limpiar o actulizar la pagina -->
+        <input type="reset" value="Reiniciar">
+        <br><br>
+        <!-- Enviar el formulario al servidor -->
+        <input type="submit" value="Enviar">
+        <br><br>
+        Seleccione su género: <br>
+        <input type="radio" name="genero">Femenino
+        <input type="radio" name="genero">Masculino
+        <br>
+        <input type="checkbox" name="genero">Femenino
+        <input type="checkbox" name="genero">Masculino
+        <br><br>
+        <!-- Crea una lista de opciones -->
+        <!-- value envia el servidor -->
+        Seleccione la Opcion:
+        <select name="Seleccione">
+            <option value="1">Opcion 1</option>
+            <option value="2">Opcion 2</option>
+            <option value="3">Opcion 3</option>
+        </select>
+
+        <p>Seleción multiple presione control</p>
+
+        <select name="seleccion multiple" multiple>
+            <option value="1">Opcion 1</option>
+            <option value="2">Opcion 2</option>
+            <option value="3">Opcion 3</option>
+            <option value="3">Opcion 4</option>
+        </select>
+
+        <p>seleccion agrupacion</p>
+        <select name="selecAgrupacion">
+            <optgroup label="Frutas">
+                <option value="1">Naranja</option>
+                <option value="2">Manzanas</option>
+                <option value="3">Sandia</option>
+                <option value="3">Durazno</option>
+            </optgroup>
+            <optgroup label="Verduras">
+                <option value="4">Lechuga</option>
+                <option value="5">Acelga</option>
+                <option value="6">zanahoria</option>
+                <option value="7">Tomate</option>
+            </optgroup>
+        </select>
+
+        <p>etiqueta boton</p>
+        <!-- puede tener mas atributos value y name -->
+        <button type="button">
+            Crear PDF
+        </button>
+        <br><br>
+
+        <!-- input se subir un archivo -->
+        <input type="file" name="pdf">
+
+        <!-- hidden es un input escondido -->
+        <input type="hidden" name="apellido"> <br> <br>
+
+        <!-- agrupar formulario -->
+        <fieldset>
+            <!-- titulo -->
+            <legend>Datos personales</legend>
+            Apellido y nombre:
+            <input type="text" name="nombre" size="30"><br>
+            Documento de identidad:
+            <input type="text" name="dni" size="8"><br>
+            Fecha de nacimiento:
+            <input type="text" name="fechanacimiento" size="12"><br>
+            Dirección:
+            <input type="text" name="direccionpersona" size="30"><br>
+        </fieldset>
+        <fieldset>
+            <legend>Datos Laborales</legend>
+            Nombre de la empresa:
+            <input type="text" name="nombreempresa" size="30"><br>
+            Actividad:
+            <input type="text" name="actividad" size="50"><br>
+            Dirección:
+            <input type="text" name="direccionempresa" size="30"><br>
+        </fieldset>
+        <!-- orden de foco de controles. -->
+        <input type="text" name="text1" size="5" tabindex="1">
+        <input type="text" name="text2" size="5" tabindex="4">
+        <input type="text" name="text3" size="5" tabindex="7">
+        <br>
+        <input type="text" name="text4" size="5" tabindex="2">
+        <input type="text" name="text5" size="5" tabindex="5">
+        <input type="text" name="text6" size="5" tabindex="8">
+        <br>
+        <input type="text" name="text7" size="5" tabindex="3">
+        <input type="text" name="text8" size="5" tabindex="6">
+        <!-- disabled para desactivar que no escriba o entre el usuario -->
+        <input type="text" name="text9" size="5" tabindex="9" disabled>
+        <br> <br>
+        <!-- maxlength limite de caracteres en input -->
+        Ingrese contraseña:
+        <input type="text" name="contra" maxlength="8"> <br><br>
+        <!-- readonly es lo mismo que disabled solo que no lo oculta solo lo miramos pero no se puede usar -->
+        Escriba un mesanje:
+        <input type="text" name="mensaje" readonly> <br><br>
+
+        <!-- <h2>Reclamos</h2>
+        <form action="mailto:reclamos@gmail.com" method="post" enctype="text/plain">
+            Ingrese su nombre:
+            <input type="text" name="nombre" size="20">
+            <br>
+            Ingrese su dirección:
+            <input type="text" name="dirección" size="30">
+            <br>
+            Informe del problema:
+            <br>
+            <textarea rows="5" cols="40" name="problema"></textarea>
+            <br>
+            <input type="submit" value="enviar">
+        </form> -->
+         <label>ingrese un nombre:</label>
+        <input type="text" name="jsjjs">
+    </form>
+
+</body>
+
+</html>

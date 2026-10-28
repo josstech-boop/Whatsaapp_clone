@@ -1,0 +1,100 @@
+.contenedor {
+    background-color: rgb(255, 255, 255);
+    border: 0.1rem solid rgb(136, 136, 136);
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+    /*cuantas columnas necesitamos*/
+    grid-template-rows: 200px 200px 200px;
+    /*Cuantas filas necesitamos*/
+    /* grid-auto-flow: column; */
+    /*Decir como empiez con filas que lo trae por defecto o colocarle columnas*/
+
+    gap: 30px;
+    place-content: center;
+
+    /* probar grid area */
+    grid-template-areas: 
+        "logo header header"
+        "main main article"
+        "div1 div2 div3";
+
+    /* grid-template-areas: ; colocamos el nombre de cada area entre comillas */
+
+    /* contendor/items: justify-items: ; horizontal
+    align-items: ; vertical
+    place-items: ; horizontal/vetical   */
+
+    /* hijos de la grilla
+    justify-self: ;
+    align-self: ;
+    place-self: ; */
+
+    /* para la grilla completa
+    justify-content: ;
+    align-content: ;
+    place-content: ; */
+
+    /* Propiedades de ubicacion 
+    grid-column: ; start end
+    grid-row: ;
+    grid-area: ;
+    */
+
+    /* Funciones especiales
+    minmax
+    repeat */
+
+    /* Keywords especiales
+    fr
+    min-content
+    max-content
+    auto-fill/auto-fit */
+
+}
+
+.item {
+    display: grid;
+    /* border: 0.1rem solid rgb(6, 6, 6); */
+    place-items: center;
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.verde1,
+.verde4 {
+    background-color: rgb(163, 244, 57);
+}
+
+.verde2,
+.verde5 {
+    background-color: rgb(3, 159, 19);
+
+}
+
+.verde3,
+.verde6 {
+    background-color: rgb(13, 90, 1);
+}
+
+.item1{
+    grid-area: logo;
+}
+.item2{
+    grid-area: header;
+}
+.item3{
+    grid-area: main;
+    
+}
+.item4{
+    grid-area: article;
+}
+.item5{
+    grid-area: div3;
+}
+.item6{
+    grid-area: div2;
+}
+.item7{
+    grid-area: div1;
+}
